@@ -57,6 +57,22 @@ Use the code-review skill to review all code. List issues as High / Medium / Low
 Confirm "npm run dev" runs without errors, and give me a short manual test checklist using the demo accounts.
 ```
 
+## Prompt 8 (Planing of Saved Job Feature)
+```text
+Job seekers should be able to save and unsave jobs both from the job details page and directly from the job cards on /jobs. Add a savedJobs collection (id, createdAt, userId, jobId) to the store with no seed data, initialize it in createSeededStore, and make sure an already-running dev server picks it up cleanly after the globalThis line with a quick comment.
+On the server side, we'll need helpers to find a single saved job, get a Set of saved job IDs for marking cards, and list a user's saved jobs newest first with pagination—attaching basic job info and skipping any records whose job no longer exists. For the API, wire up GET, POST & DELETE.
+```
+
+## Prompt 9 (Build prompt for Saved Job Feature)
+```text
+Job seekers should be able to save and unsave public jobs from both the /jobs cards and the job details page, and view them at /saved-jobs. Add a collection to the store with no seed data, initialize it in createSeededStore, and add store.savedJobs ??= [] after the globalThis line so a running dev server picks it up. Add Zod validation for jobId and the list pagination query.
+```
+
+## Prompt 10 (AI got wrong and how I fixed it)
+```text
+I found four small bugs in the save button: a fast double click can produce a false error, a stale label can persist after a 409 or 404, the label says "Saving…" while unsaving, and the DELETE route skips Zod validation. I'm fixing all four and dropping aria-pressed, since it conflicts with the changing label.
+```
+
 ### Demo Accounts
 
 | Role       | Email             | Password    |
