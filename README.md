@@ -90,16 +90,12 @@ I found four small bugs in the save button: a fast double click can produce a fa
 
 ## Clone the Github Repo
 ```bash
-git clone https://github.com/risalshahed/mern-17-ostad.git
+git clone https://github.com/kalamcreation/job-portal-next.git
 ```
 
 ## Change to the Directory
 ```bash
-cd mern-17-ostad
-```
-## Switch to the Branch
-```bash
-git switch module-20-job-portal
+cd job-portal-next
 ```
 
 ## Install & Run the Project
